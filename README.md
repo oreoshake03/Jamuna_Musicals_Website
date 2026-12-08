@@ -43,7 +43,7 @@ The redesign complements the existing online shop rather than replacing its full
 | --- | --- |
 | Homepage | Introduces the business, highlights harmoniums and offers direct links to the catalogue and showroom information. |
 | Category shortcuts | Provides visual entry points for harmoniums, guitars, tabla, keyboards and other Indian instruments. |
-| Featured catalogue | Displays ten instruments with photographs, descriptions, categories and enquiry actions. |
+| Featured catalogue | Displays 44 catalogue entries, with descriptions, usage guidance, specifications where verified, photographs and enquiry actions. |
 | Search | Filters instruments by keywords in their names, descriptions and categories as the user types. |
 | Category filters | Narrows the catalogue to harmoniums, guitars, keyboards or percussion. |
 | Sorting | Displays products in featured order, alphabetical A–Z order or reverse alphabetical order. |
@@ -254,7 +254,7 @@ Official instructions: [Creating a GitHub Pages site](https://docs.github.com/en
 
 The site is deliberately a lightweight product-discovery and enquiry experience. It does not provide real-time stock or prices, customer accounts, online payments, order management or a server-side content editor. The existing store remains available for broader product browsing.
 
-Potential future improvements include a larger catalogue, verified detailed product specifications, live inventory integration, a content management system, multilingual content and a dedicated product comparison feature. These can be considered according to the business's needs and maintenance capacity.
+Potential future improvements include complete SKU-specific photography, live inventory integration, a content management system and multilingual content. These can be considered according to the business's needs and maintenance capacity.
 
 ## Image credits and usage
 
@@ -303,3 +303,34 @@ Development references:
 ---
 
 Developed as a web development final project for IIM Bangalore's BBA in Digital Business and Entrepreneurship programme.
+
+
+## Expanded catalogue
+
+The catalogue contains **44 entries**. The original product IDs are retained so existing saved items and shared links continue to work. Cards now explain the instrument, its intended use and key features, with longer descriptions and available specifications in the product detail dialog. The catalogue initially displays 18 entries, with a Show more button; search, brand filters and category filters always operate on the entire dataset.
+
+Named additions are based on Jamuna’s published [traditional instruments](https://jamunamusic.com/indian-traditional-instruments/), [guitars](https://jamunamusic.com/guitars/), [tabla](https://jamunamusic.com/tabla/), [dholak](https://jamunamusic.com/dholak/) and [home catalogue](https://jamunamusic.com/) listings. Descriptions are written in original language using the published features. All prices and availability are confirmed through the shop, not stored as live inventory. Exact model photos are used where identifiable; other images are genuine catalogue photos from the supplied image archive clearly labelled as representative, and customers can view the official range for model-specific photography.
+
+### Additional local photo assets
+
+| Asset | Original file in supplied archive |
+|---|---|
+| `assets/harmonium-dark.webp` | `8-1-2.png` |
+| `assets/harmonium-standing.webp` | `5-5-1.png` |
+| `assets/harmonium-black.webp` | `4-7-2.png` |
+| `assets/harmonium-blue-angle.webp` | `1-8-2.png` |
+| `assets/tabla-pair.webp` | `4-5-2.png` |
+| `assets/brass-bayan.webp` | `1-5-2.png` |
+| `assets/dhol-decorated.webp` | `1-1-6.png` |
+| `assets/guitar-black.webp` | `1-5.png` |
+| `assets/guitar-sunburst-electric.webp` | `7-12.png` |
+| `assets/guitar-silver-electric.webp` | `2-18.png` |
+| `assets/guitar-brown-cutaway.webp` | `2-7.png` |
+| `assets/guitar-brown.webp` | `3-1.png` |
+| `assets/keyboard-mini-white.webp` | `2-5.png` |
+| `assets/keyboard-mini-green.webp` | `1-2.png` |
+| `assets/keyboard-slim.webp` | `2-9.png` |
+| `assets/keyboard-arranger.webp` | `2-19.png` |
+| `assets/keyboard-standard.webp` | `2-16.png` |
+| `assets/keyboard-black.webp` | `2-17.png` |
+
